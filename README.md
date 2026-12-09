@@ -25,3 +25,19 @@ python --version
 2. Loop through the list [120, 150, 90, 200] and print each production value.
 3. Create a dictionary for a pump with ID, pressure and status. Print the pressure.
 4. Write a function that accepts tonnes per hour and hours and returns total tonnes.
+
+## Module 03
+- Exercises
+1. Create a text file named shift_notes.txt and write one line describing a conveyor inspection.
+2. Read a JSON file containing an equipment ID and status, then print both values.
+3. Handle a user entering a non-numeric temperature without crashing.
+4. Write a function that returns True when a temperature is between 0 and 120 inclusive; test the boundary values.
+
+## Module 04
+- Exercises
+1. Create a Pump class with pump_id, pressure_bar and status attributes.
+2. Add a method to the Pump class that returns LOW when pressure is below 5 bar, otherwise NORMAL.
+3. Create two Conveyor objects and print their IDs and statuses.
+4. Move your Motor class into equipment.py and import it into run_monitor.py.
+
+

@@ -64,5 +64,30 @@ A local computer can also be used for the first lessons.
 4. Group measurements by equipment_id and calculate average temperature.
 5. Explain why SQL parameters and least-privilege database accounts are important.
 
+## Module 07
+
+`pip install streamlit`
+
+![alt text](image-1.png)
+
+![alt text](image-2.png)
+
+1. Create a Streamlit page that displays the title and a metric for the latest motor temperature.
+2. Add an equipment selector that filters a DataFrame.
+3. Explain the difference between a REST API and a dashboard.
+4. Explain why an anomaly flag does not automatically mean equipment failure.
+5. List two ways to reduce data leakage when training on time-series data.
+
+## Module  08
+
+- Exercises
+1. Draw an architecture diagram showing data source, Python acquisition, validation, storage and dashboard.
+2. Generate at least 100 simulated readings for one conveyor.
+3. Implement a function that classifies temperature using documented training thresholds.
+4. Store readings in CSV or SQL Server and show the latest 20 records.
+5. Test disconnected source, missing temperature, invalid numeric value and stale timestamp cases.
+6. Write a one-page handover note describing the system, tests, limitations and future improvements.
+
+
 
 

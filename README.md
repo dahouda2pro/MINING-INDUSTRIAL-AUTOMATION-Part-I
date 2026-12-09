@@ -2,14 +2,16 @@
 Beginner to Applied Industrial Automation
 
 ## Recommended development environment
-Use Ubuntu Server 24.04 for development, with access from your Windows computer through SSH or VS Code Remote SSH. A local computer can also be used for the first lessons.
+Use Ubuntu Server 24.04 for development, with access from your Windows computer through SSH or VS Code Remote SSH. 
+A local computer can also be used for the first lessons.
 
-`sudo apt update
-sudo apt install -y python3 python3-pip python3-venv git
-python3 -m venv .venv_lab
-source .venv_lab/bin/activate
-python --version
-`
+`sudo apt update`
+`sudo apt install -y python3 python3-pip python3-venv git`
+`python3 -m venv .venv_lab`
+`source .venv_lab/bin/activate`
+`python --version`
+
+
 ![alt text](image.png)
 
 ## Module 01
@@ -39,5 +41,28 @@ python --version
 2. Add a method to the Pump class that returns LOW when pressure is below 5 bar, otherwise NORMAL.
 3. Create two Conveyor objects and print their IDs and statuses.
 4. Move your Motor class into equipment.py and import it into run_monitor.py.
+
+## Module 05
+
+`pip install pymodbus`
+
+- Exercises
+1. Explain the difference between an IP address and a TCP port.
+2. Name the four common Modbus data areas: coils, discrete inputs, input registers and holding registers.
+3. Why must you confirm register address and scaling before interpreting a value?
+4. Describe the publisher, broker and subscriber roles in MQTT.
+5. List three security controls for an industrial communication lab.
+
+## Module 06
+
+`pip install pandas`
+
+- Exercises
+1. Load a CSV file into a DataFrame and print its row count, columns and data types.
+2. Convert a timestamp column to datetime and sort readings from oldest to newest.
+3. Remove duplicate rows and report how many rows were removed.
+4. Group measurements by equipment_id and calculate average temperature.
+5. Explain why SQL parameters and least-privilege database accounts are important.
+
 
 
